@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <title>Contact Us - Beauty Salon</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f8f8f8;
+            margin: 0;
+        }
+
+        .container {
+            width: 50%;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: pink;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: hotpink;
+            color: white;
+        }
+
+        .info {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .social-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    margin: 10px;
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+/* Default color (optional) */
+.social-icons a i {
+    color: #333;
+}
+
+/* Telegram */
+.social-icons a .fa-telegram {
+    color: #0088cc;
+}
+
+/* YouTube */
+.social-icons a .fa-youtube {
+    color: #ff0000;
+}
+
+
+.social-icons a .fa-tiktok {
+    color: #000000;
+}
+
+.social-icons a .fa-instagram {
+    color: #e1306c;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+    </style>
+</head>
+
+<body>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+    <div class="container">
+        <h2>Contact Us</h2>
+
+        <!-- FORM -->
+        <form action="contact.php" method="POST">
+
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+            <input type="text" name="phone" placeholder="Enter your phone">
+
+            <textarea name="message" placeholder="Write your message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <div class="info">
+            <p><b>Address:</b> adama, Ethiopia</p>
+            <p><b>Phone:</b> +251-972-823483</p>
+            <p><b>Email:</b> salon@email.com</p>
+    
+<div class="social-icons">
+    <a href="https://t.me/@hulubesu27" target="_blank">
+        <i class="fab fa-telegram"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@yourchannel" target="_blank">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/@yourusername" target="_blank">
+        <i class="fab fa-tiktok"></i>
+    </a>
+
+    <a href="https://www.instagram.com/yourusername" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+</body>
+</html>
